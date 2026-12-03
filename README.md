@@ -16,6 +16,8 @@
 
 **784 → 256 (ReLU) → 10 (softmax)** · cross-entropy loss · SGD with momentum
 
+Write-up: [Implementing a Neural Network in 200 Lines of C](https://itskonrad.com/blog/neural-network-in-200-lines-of-c/)
+
 ## Quick start
 
 The MNIST training set is included in `data/`.
